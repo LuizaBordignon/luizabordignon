@@ -5,6 +5,7 @@
 * 🔭 Atualmente estou me aprofundando em desenvolvimento backend e criando aplicações full-stack.
 * 🌱 Estou estudando **TypeScript e Workflows de IA**.
 * 📫 Contato: **[luizabordignonmoro@gmail.com](mailto:luizabordignonmoro@gmail.com)**
+* 🌐 Portifólio: <a href="https://luiza.skipperco.tech/" target="_blank">Clique aqui!</a> 
 
 ---
 
